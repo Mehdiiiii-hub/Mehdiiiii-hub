@@ -9,8 +9,9 @@ Je travaille des deux côtés, attaque et défense : on détecte mieux ce qu'on 
 
 | Projet | Ce qu'il montre | Stack |
 | --- | --- | --- |
-| [soc-lab](https://github.com/Mehdiiiii-hub/soc-lab) : supervision et détection (stage, distributeur automobile) | 271 alertes MITRE ATT&CK remontées sur la campagne de tests ; panne d'agent détectée en 3 min | pfSense, Zabbix 7.0, Wazuh 4.9 |
+| [soc-lab](https://github.com/Mehdiiiii-hub/soc-lab) : supervision et détection (stage, distributeur automobile) | 271 alertes Wazuh en 24 h de tests, techniques classées MITRE ATT&CK ; panne d'agent détectée en 3 min | pfSense, Zabbix 7.0, Wazuh 4.9 |
 | [CyberSOC AI](https://github.com/Mehdiiiii-hub/cybersoc-ai) : la défense | Assistant SOC local : tri de logs, score de menace, corrélation des attaques par IP, mapping MITRE ATT&CK, questions à un LLM appuyé sur une base de connaissances | Python, Ollama, ChromaDB |
+| [BotRadar](https://github.com/Mehdiiiii-hub/botradar) : la détection | Trouve les robots dans un journal web, preuves à l'appui : rythme, empreinte TLS (JA4), adresses multiples. Sur un vrai journal, à l'aveugle : 79 % des robots déclarés retrouvés dès 5 pages, 147 tests | Python |
 | [AI Recon Assistant](https://github.com/Mehdiiiii-hub/ai-recon-assistant) : l'attaque, en lab | Scan nmap limité à un périmètre autorisé, 19 règles CVE / ATT&CK, rapport de pentest dont chaque identifiant cité par l'IA est vérifié | Python, Nmap, Ollama |
 | [RugRadar](https://github.com/Mehdiiiii-hub/rugradar) : l'enquête | Détection d'arnaques sur la blockchain Solana : 26 pièges documentés, origine des fonds, [étude de cas sur deux tokens réels](https://github.com/Mehdiiiii-hub/rugradar/blob/main/docs/case-study/README.md), 223 tests | Python, React, Ollama |
 | [AI Log Analyzer](https://github.com/Mehdiiiii-hub/ai-log-analyzer) | Détection par règles sur logs Linux et Windows : brute-force, password spraying, connexion réussie après échecs (T1110, T1078), 52 tests | Python |
